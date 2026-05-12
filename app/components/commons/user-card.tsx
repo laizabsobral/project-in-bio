@@ -1,8 +1,8 @@
-import { Github, Instagram, Linkedin, Plus, Twitter } from "lucide-react";
+import { Code2, Link, Plus, X, Image } from "lucide-react";
 import Button from "../ui/button";
 
 export default function UserCard() {
-  const icons = [Github, Instagram, Linkedin, Twitter, Plus];
+  const icons = [Code2, Image, Link, X, Plus];
 
   return (
     <div className="w-[348px] flex flex-col gap-5 items-center p-5 border border-white border-opacity-10 bg-[#121212] rounded-3xl text-white">
